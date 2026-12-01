@@ -4,7 +4,7 @@ import uuid
 from websockets import ServerConnection
 from websockets.exceptions import ConnectionClosed
 
-from .logger import logger
+from .framework.logger import logger
 
 
 class Conn:
